@@ -1,3 +1,5 @@
-**[Home]()**
+**[Google Drive](#)**
 
-**[Docs]()**
+**[Trello](#)**
+
+**[Slides](#)**
