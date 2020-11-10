@@ -1,5 +1,3 @@
-# Docs
-
 ## Asset Naming ❮📛❯
 
 ### 🚫 Non-Code Assets 
