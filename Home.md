@@ -1,6 +1,8 @@
-# Civil Matters 
-
 <details>
+
+# Welcome 👋🏽
+
+## Checkout our documentation for any code standards!📄
 
 <summary>Gameheads</summary>
 
