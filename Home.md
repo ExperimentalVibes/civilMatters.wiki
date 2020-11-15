@@ -1,9 +1,8 @@
-<details>
-
 # Welcome 👋🏽
 
 ## Checkout our documentation for any code standards!📄
 
+<details>
 <summary>Gameheads</summary>
 
 # [Gameheads](https://gameheadsoakland.org/)
