@@ -1,6 +1,6 @@
 # Welcome 👋🏽
 
-## Checkout our documentation for any code standards!📄
+🚨 Checkout our [documentation](https://github.com/ExperimentalVibes/CivilMatters/wiki/Documentation) for any code standards!📄_
 
 <details>
 <summary>Gameheads</summary>
