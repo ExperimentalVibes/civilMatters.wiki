@@ -1,5 +1,4 @@
 ## Team Resources
-- **[Docs]()
 
 - **[Google Drive](https://drive.google.com/drive/folders/1bFdkTPQMl99uozLrOpK--pi9fxXTQjOW?usp=sharing)**
 
